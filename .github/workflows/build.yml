@@ -1,0 +1,113 @@
+name: Build
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate build metadata
+        id: meta
+        shell: pwsh
+        run: |
+          $version   = (Get-Content frontend/package.json | ConvertFrom-Json).version
+          $timestamp = Get-Date -Format "yyyy-MM-dd_HH-mm-ss"
+          $tag       = Get-Date -Format "yyyyMMdd-HHmmss"
+          $pkgName   = "ControllerMeta_v${version}_${tag}"
+          $buildNum  = "${{ github.run_number }}"
+
+          echo "version=$version"       >> $env:GITHUB_OUTPUT
+          echo "timestamp=$timestamp"   >> $env:GITHUB_OUTPUT
+          echo "tag=$tag"               >> $env:GITHUB_OUTPUT
+          echo "pkg_name=$pkgName"      >> $env:GITHUB_OUTPUT
+          echo "build_num=$buildNum"    >> $env:GITHUB_OUTPUT
+
+      - name: Install pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "pnpm"
+          cache-dependency-path: frontend/pnpm-lock.yaml
+
+      - name: Add MSBuild to PATH
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Verify Frontend and Backend
+        env:
+          BUILD_TIMESTAMP: ${{ steps.meta.outputs.timestamp }}
+          BUILD_NUMBER: ${{ steps.meta.outputs.build_num }}
+          BUILD_COMMIT: ${{ github.sha }}
+          BUILD_VARIANT: github
+        run: pwsh -NoProfile -File scripts/verify.ps1 -PlatformToolset v143 -OutDir bin/Release/
+
+      - name: Package artifact
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        shell: pwsh
+        run: |
+          $distPath = "dist"
+          New-Item -ItemType Directory -Force -Path $distPath
+          $exeSource = "bin\Release\ControllerMeta.exe"
+          $zipName = "${{ steps.meta.outputs.pkg_name }}.zip"
+
+          Copy-Item $exeSource "$distPath\ControllerMeta.exe"
+          Compress-Archive -Path $exeSource -DestinationPath "$distPath\$zipName" -Force
+
+      - name: Package exact symbols
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        shell: pwsh
+        run: |
+          $symbolsPath = "symbols"
+          $exeSource = "bin\Release\ControllerMeta.exe"
+          $pdbSource = "bin\Release\ControllerMeta.pdb"
+          New-Item -ItemType Directory -Force -Path $symbolsPath
+          Copy-Item $exeSource "$symbolsPath\ControllerMeta.exe"
+          Copy-Item $pdbSource "$symbolsPath\ControllerMeta.pdb"
+
+          $manifest = [ordered]@{
+            version = "${{ steps.meta.outputs.version }}"
+            buildNumber = [int]"${{ steps.meta.outputs.build_num }}"
+            commit = "${{ github.sha }}"
+            variant = "github"
+            configuration = "Release"
+            platform = "x64"
+            buildTimestamp = "${{ steps.meta.outputs.timestamp }}"
+            executableSha256 = (Get-FileHash $exeSource -Algorithm SHA256).Hash.ToLowerInvariant()
+            pdbSha256 = (Get-FileHash $pdbSource -Algorithm SHA256).Hash.ToLowerInvariant()
+          }
+          $manifest | ConvertTo-Json | Set-Content "$symbolsPath\manifest.json" -Encoding utf8
+
+      - name: Upload Executable Only
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: ControllerMeta.exe
+          path: dist/ControllerMeta.exe
+          if-no-files-found: error
+
+      - name: Upload Versioned Zip
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: ControllerMeta_Release_Package
+          path: dist/${{ steps.meta.outputs.pkg_name }}.zip
+          if-no-files-found: error
+
+      - name: Upload Exact Symbols
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: ControllerMeta_Symbols_${{ steps.meta.outputs.version }}_${{ steps.meta.outputs.tag }}
+          path: symbols/
+          if-no-files-found: error

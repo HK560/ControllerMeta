@@ -1,24 +1,86 @@
-# Logs
-logs
+# Visual Studio
+.vs/
+[Dd]ebug/
+[Rr]elease/
+/x64/
+/x86/
+[Aa]rm/
+[Aa]rm64/
+bld/
+[Bb]in/
+[Oo]bj/
+*.user
+*.aps
+*.pch
+*.vspscc
+*.vssscc
+*_i.c
+*_p.c
+*_h.h
+*.res
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp
+*.tmp_proj
 *.log
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+.view/
+
+# MSBuild & Local Build Outputs
+ipch/
+*.cache
+*.ilk
+*.pdb
+*.exp
+*.lib
+*.exe
+*.obj
+*.tlog
+*.lastbuildstate
+*.unsuccessfulbuild
+*.iobj
+*.ipdb
+Directory.Build.props
+compile_commands.json
+nuget.exe
+
+# NuGet Packages
+packages/
+*.nupkg
+
+# WebView2 Fixed Version and User Data
+*.WebView2/
+
+# Node / Frontend
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+dist-ssr/
+*.local
+.env
+.env.*
+!.env.example
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
-lerna-debug.log*
 
-node_modules
-dist
-dist-ssr
-*.local
-
-# Editor directories and files
-.vscode/*
-!.vscode/extensions.json
-.idea
+# OS Files
 .DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+Thumbs.db
+
+# Generated & Staging Files
+/build/
+.worktrees/
+.agents/
+*.bak
+include/BuildInfo.h
+include/generated/frontend_resources.h
+include/generated/frontend_resources.rcinc

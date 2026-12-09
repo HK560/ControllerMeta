@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>18.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{e552c8d5-b522-478e-b355-7c3e8c8951af}</ProjectGuid>
+    <RootNamespace>ControllerMeta</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+    <WebView2UseStatic>true</WebView2UseStatic>
+    <WebView2LoaderPreference>Static</WebView2LoaderPreference>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v145</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <PreBuildEvent>
+      <Command>powershell -NoProfile -ExecutionPolicy Bypass -File "$(ProjectDir)scripts\gen_build_info.ps1" -SteamBuild "$(EnableSteamBuild)"</Command>
+      <Message>Generating BuildInfo.h...</Message>
+    </PreBuildEvent>
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>hid.lib;version.lib;dbghelp.lib;bcrypt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <PreBuildEvent>
+      <Command>powershell -NoProfile -ExecutionPolicy Bypass -File "$(ProjectDir)scripts\gen_build_info.ps1" -SteamBuild "$(EnableSteamBuild)"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$(ProjectDir)scripts\gen_frontend_resources.ps1"</Command>
+      <Message>Generating BuildInfo.h and frontend resource manifest...</Message>
+    </PreBuildEvent>
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>DebugFull</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)$(TargetName).pdb</ProgramDatabaseFile>
+      <AdditionalDependencies>hid.lib;version.lib;dbghelp.lib;bcrypt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <PreBuildEvent>
+      <Command>powershell -NoProfile -ExecutionPolicy Bypass -File "$(ProjectDir)scripts\gen_build_info.ps1" -SteamBuild "$(EnableSteamBuild)"</Command>
+      <Message>Generating BuildInfo.h...</Message>
+    </PreBuildEvent>
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>hid.lib;version.lib;dbghelp.lib;bcrypt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <PreBuildEvent>
+      <Command>powershell -NoProfile -ExecutionPolicy Bypass -File "$(ProjectDir)scripts\gen_build_info.ps1" -SteamBuild "$(EnableSteamBuild)"
+powershell -NoProfile -ExecutionPolicy Bypass -File "$(ProjectDir)scripts\gen_frontend_resources.ps1"</Command>
+      <Message>Generating BuildInfo.h and frontend resource manifest...</Message>
+    </PreBuildEvent>
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <AdditionalOptions>/utf-8 %(AdditionalOptions)</AdditionalOptions>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>DebugFull</GenerateDebugInformation>
+      <ProgramDatabaseFile>$(OutDir)$(TargetName).pdb</ProgramDatabaseFile>
+      <AdditionalDependencies>hid.lib;version.lib;dbghelp.lib;bcrypt.lib;%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+  </ItemDefinitionGroup>
+  <!-- Steam 构建：通过命令行 /p:EnableSteamBuild=true 或本地 Directory.Build.props 启用。 -->
+  <!-- 例如：msbuild /p:Configuration=Release /p:Platform=x64 /p:EnableSteamBuild=true    -->
+  <!-- 默认（未定义或 false）编译为 GitHub 独立版本，无任何 Steam 依赖。                  -->
+  <PropertyGroup>
+    <EnableSteamBuild Condition="'$(EnableSteamBuild)'==''">false</EnableSteamBuild>
+  </PropertyGroup>
+  <!-- Steam Debug 构建：启用 CM_STEAM_BUILD + CM_STEAM_NO_RESTART，跳过 RestartAppIfNecessary 检查，方便本地调试。 -->
+  <ItemDefinitionGroup Condition="'$(EnableSteamBuild)'=='true' AND '$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <PreprocessorDefinitions>CM_STEAM_BUILD;CM_STEAM_NO_RESTART;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir)src\public\steam;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>steam_api64.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)src\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(EnableSteamBuild)'=='true' AND '$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <PreprocessorDefinitions>CM_STEAM_BUILD;_CRT_SECURE_NO_WARNINGS;CM_STEAM_NO_RESTART;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir)src\public\steam;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <AdditionalDependencies>steam_api64.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <AdditionalLibraryDirectories>$(ProjectDir)src\lib;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="include\GamepadManager.h" />
+    <ClInclude Include="include\GamepadHID.h" />
+    <ClInclude Include="include\mapping\GamepadProfile.h" />
+    <ClInclude Include="include\mapping\MappingStrategy.h" />
+    <ClInclude Include="include\protocols\IHidProtocolHandler.h" />
+    <ClInclude Include="include\protocols\HidProtocolSwitchPro.h" />
+    <ClInclude Include="include\protocols\HidProtocolDS5.h" />
+    <ClInclude Include="include\protocols\HidProtocolDS4.h" />
+    <ClInclude Include="include\GamepadXInput.h" />
+    <ClInclude Include="include\GamepadGameInput.h" />
+    <ClInclude Include="include\GamepadSteamInput.h" />
+    <ClInclude Include="include\IGamepad.h" />
+    <ClInclude Include="include\GameInputHelper.h" />
+    <ClInclude Include="include\InputDiagnostics.h" />
+    <ClInclude Include="include\protocols\SteamInputDataProvider.h" />
+    <ClInclude Include="include\protocols\SteamInputPoller.h" />
+    <ClInclude Include="include\protocols\XInputDataProvider.h" />
+    <ClInclude Include="include\ISteamService.h" />
+    <ClInclude Include="include\SteamServiceNull.h" />
+    <ClInclude Include="include\SteamInputSessionFilter.h" />
+    <ClInclude Include="include\SteamServiceImpl.h" />
+    <ClInclude Include="include\OverlayServer.h" />
+    <ClInclude Include="include\resource.h" />
+    <ClInclude Include="include\BuildInfo.h" />
+    <ClInclude Include="include\CrashReporter.h" />
+    <ClInclude Include="include\WorkerThread.h" />
+    <ClInclude Include="include\SettingsManager.h" />
+    <ClInclude Include="include\DeviceFilter.h" />
+    <ClInclude Include="include\AppHost.h" />
+    <ClInclude Include="include\DataPipeline.h" />
+    <ClInclude Include="include\DeviceFeatures.h" />
+    <ClInclude Include="include\DesktopOverlayWindow.h" />
+    <ClInclude Include="include\DesktopOverlayWindowManager.h" />
+    <ClInclude Include="include\tools\ToolDescriptor.h" />
+    <ClInclude Include="include\tools\IToolBackend.h" />
+    <ClInclude Include="include\tools\ToolRegistry.h" />
+    <ClInclude Include="include\tools\ToolWindow.h" />
+    <ClInclude Include="include\tools\ToolWindowManager.h" />
+    <ClInclude Include="include\tools\ds_info\DsInfoProtocolParser.h" />
+    <ClInclude Include="include\tools\ds_info\DsHidSession.h" />
+    <ClInclude Include="include\tools\device_dump\DeviceDumpDecoder.h" />
+    <ClInclude Include="include\tools\device_dump\DeviceDumpModels.h" />
+    <ClInclude Include="include\tools\device_dump\DeviceDumpCollectors.h" />
+    <ClInclude Include="include\tools\device_dump\DeviceDumpSerializer.h" />
+    <ClInclude Include="include\HidMonitorService.h" />
+    <ClInclude Include="include\IpcRouter.h" />
+    <ClInclude Include="include\OverlayTemplateRegistry.h" />
+    <ClInclude Include="include\UpdateChecker.h" />
+    <ClInclude Include="include\FileDigest.h" />
+    <ClInclude Include="include\UpdateInstaller.h" />
+    <ClInclude Include="include\Utils.h" />
+    <ClInclude Include="include\DataSource.h" />
+    <ClInclude Include="include\IDataProvider.h" />
+    <ClInclude Include="include\protocols\GameInputDataProvider.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="ControllerMeta.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\ControllerMeta.cpp" />
+    <ClCompile Include="src\CrashReporter.cpp" />
+    <ClCompile Include="src\GamepadHID.cpp" />
+    <ClCompile Include="src\mapping\MappingStrategy.cpp" />
+    <ClCompile Include="src\protocols\IHidProtocolHandler.cpp" />
+    <ClCompile Include="src\protocols\HidProtocolSwitchPro.cpp" />
+    <ClCompile Include="src\protocols\HidProtocolDS5.cpp" />
+    <ClCompile Include="src\protocols\HidProtocolDS4.cpp" />
+    <ClCompile Include="src\GamepadManager.cpp" />
+    <ClCompile Include="src\GamepadXInput.cpp" />
+    <ClCompile Include="src\GamepadGameInput.cpp" />
+    <ClCompile Include="src\GamepadSteamInput.cpp" />
+    <ClCompile Include="src\GameInputHelper.cpp" />
+    <ClCompile Include="src\InputDiagnostics.cpp" />
+    <ClCompile Include="src\SteamService.cpp" />
+    <ClCompile Include="src\SteamServiceImpl.cpp">
+      <ExcludedFromBuild Condition="'$(EnableSteamBuild)'!='true'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="src\protocols\SteamInputDataProvider.cpp">
+      <ExcludedFromBuild Condition="'$(EnableSteamBuild)'!='true'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="src\protocols\SteamInputPoller.cpp">
+      <ExcludedFromBuild Condition="'$(EnableSteamBuild)'!='true'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="src\protocols\XInputDataProvider.cpp" />
+    <ClCompile Include="src\DeviceDatabase.cpp" />
+    <ClCompile Include="src\OverlayServer.cpp" />
+    <ClCompile Include="src\UpdateChecker.cpp" />
+    <ClCompile Include="src\FileDigest.cpp" />
+    <ClCompile Include="src\UpdateInstaller.cpp" />
+    <ClCompile Include="src\WorkerThread.cpp" />
+    <ClCompile Include="src\SettingsManager.cpp" />
+    <ClCompile Include="src\DeviceFilter.cpp" />
+    <ClCompile Include="src\AppHost.cpp" />
+    <ClCompile Include="src\DataPipeline.cpp" />
+    <ClCompile Include="src\DesktopOverlayWindow.cpp" />
+    <ClCompile Include="src\DesktopOverlayWindowManager.cpp" />
+    <ClCompile Include="src\tools\ToolRegistry.cpp" />
+    <ClCompile Include="src\tools\ToolWindow.cpp" />
+    <ClCompile Include="src\tools\ToolWindowManager.cpp" />
+    <ClCompile Include="src\tools\handlers\ds_info\DsInfoProtocolParser.cpp" />
+    <ClCompile Include="src\tools\handlers\ds_info\DsHidSession.cpp" />
+    <ClCompile Include="src\tools\handlers\ds_info\DsInfoToolBackend.cpp" />
+    <ClCompile Include="src\tools\handlers\device_dump\DeviceDumpDecoder.cpp" />
+    <ClCompile Include="src\tools\handlers\device_dump\DeviceDumpCollectors.cpp" />
+    <ClCompile Include="src\tools\handlers\device_dump\DeviceDumpSerializer.cpp" />
+    <ClCompile Include="src\tools\handlers\device_dump\DeviceInfoDumpToolBackend.cpp" />
+    <ClCompile Include="src\HidMonitorService.cpp" />
+    <ClCompile Include="src\IpcRouter.cpp" />
+    <ClCompile Include="src\OverlayTemplateRegistry.cpp" />
+    <ClCompile Include="src\Utils.cpp" />
+    <ClCompile Include="src\protocols\GameInputDataProvider.cpp" />
+    <ClCompile Include="src\protocols\IDataProvider.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+    <Import Project="packages\Microsoft.Web.WebView2.1.0.3800.47\build\native\Microsoft.Web.WebView2.targets" Condition="Exists('packages\Microsoft.Web.WebView2.1.0.3800.47\build\native\Microsoft.Web.WebView2.targets')" />
+    <Import Project="packages\Microsoft.GameInput.3.2.138\build\native\targets\Microsoft.GameInput.targets" Condition="Exists('packages\Microsoft.GameInput.3.2.138\build\native\targets\Microsoft.GameInput.targets')" />
+  </ImportGroup>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('packages\Microsoft.Web.WebView2.1.0.3800.47\build\native\Microsoft.Web.WebView2.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Microsoft.Web.WebView2.1.0.3800.47\build\native\Microsoft.Web.WebView2.targets'))" />
+    <Error Condition="!Exists('packages\Microsoft.GameInput.3.2.138\build\native\targets\Microsoft.GameInput.targets')" Text="$([System.String]::Format('$(ErrorText)', 'packages\Microsoft.GameInput.3.2.138\build\native\targets\Microsoft.GameInput.targets'))" />
+  </Target>
+</Project>

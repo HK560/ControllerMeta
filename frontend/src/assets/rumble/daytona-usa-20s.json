@@ -1,0 +1,6018 @@
+{
+  "format": "ezvg-rumble",
+  "version": 1,
+  "name": "Daytona USA Circuit Edition · 20s demo",
+  "source": "vigem-x360-notification",
+  "time_unit": "us",
+  "amplitude_max": 255,
+  "duration_us": 20000000,
+  "initial_state": {
+    "large_motor": 0,
+    "small_motor": 0
+  },
+  "events": [
+    {
+      "t_us": 16667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 33333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 50000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 66667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 83333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 100000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 116667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 133333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 150000,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 166667,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 183333,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 200000,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 216667,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 233333,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 250000,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 266667,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 283333,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 300000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 316667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 333333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 350000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 366667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 383333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 400000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 416667,
+      "large_motor": 128,
+      "small_motor": 114
+    },
+    {
+      "t_us": 433333,
+      "large_motor": 128,
+      "small_motor": 114
+    },
+    {
+      "t_us": 450000,
+      "large_motor": 128,
+      "small_motor": 114
+    },
+    {
+      "t_us": 466667,
+      "large_motor": 128,
+      "small_motor": 114
+    },
+    {
+      "t_us": 483333,
+      "large_motor": 128,
+      "small_motor": 114
+    },
+    {
+      "t_us": 500000,
+      "large_motor": 128,
+      "small_motor": 114
+    },
+    {
+      "t_us": 516667,
+      "large_motor": 128,
+      "small_motor": 114
+    },
+    {
+      "t_us": 533333,
+      "large_motor": 128,
+      "small_motor": 114
+    },
+    {
+      "t_us": 550000,
+      "large_motor": 128,
+      "small_motor": 114
+    },
+    {
+      "t_us": 566667,
+      "large_motor": 128,
+      "small_motor": 114
+    },
+    {
+      "t_us": 583333,
+      "large_motor": 128,
+      "small_motor": 114
+    },
+    {
+      "t_us": 600000,
+      "large_motor": 128,
+      "small_motor": 114
+    },
+    {
+      "t_us": 616667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 633333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 650000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 666667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 683333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 700000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 716667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 733333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 750000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 766667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 783333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 800000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 816667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 833333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 850000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 866667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 883333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 900000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 916667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 933333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 950000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 966667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 983333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1000000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1016667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1033333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1050000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1066667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1083333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1100000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1116667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1133333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1150000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1166667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1183333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1200000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1216667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1233333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1250000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1266667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1283333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1300000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1316667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1333333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1350000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1366667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1383333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1400000,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 1416667,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 1433333,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 1450000,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 1466667,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 1483333,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 1500000,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 1516667,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 1533333,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 1550000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1566667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1583333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1600000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1616667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1633333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1650000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1666667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1683333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1700000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1716667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1733333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1750000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1766667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1783333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1800000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1816667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1833333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1850000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1866667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1883333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1900000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1916667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1933333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1950000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1966667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 1983333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2000000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2016667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2033333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2050000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2066667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2083333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2100000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2116667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2133333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2150000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2166667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2183333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2200000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2216667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2233333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2250000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2266667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2283333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2300000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2316667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2333333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2350000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2366667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2383333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2400000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2416667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2433333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2450000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2466667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2483333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2500000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2516667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2533333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2550000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2566667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2583333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2600000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2616667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2633333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2650000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2666667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2683333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2700000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2716667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2733333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2750000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2766667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2783333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2800000,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 2816667,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 2833333,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 2850000,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 2866667,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 2883333,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 2900000,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 2916667,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 2933333,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 2950000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2966667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 2983333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 3000000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 3016667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 3033333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 3050000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 3066667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 3083333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 3100000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 3116667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 3133333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 3150000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 3166667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 3183333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 3200000,
+      "large_motor": 97,
+      "small_motor": 124
+    },
+    {
+      "t_us": 3216667,
+      "large_motor": 98,
+      "small_motor": 124
+    },
+    {
+      "t_us": 3233333,
+      "large_motor": 98,
+      "small_motor": 124
+    },
+    {
+      "t_us": 3250000,
+      "large_motor": 98,
+      "small_motor": 124
+    },
+    {
+      "t_us": 3266667,
+      "large_motor": 98,
+      "small_motor": 125
+    },
+    {
+      "t_us": 3283333,
+      "large_motor": 98,
+      "small_motor": 125
+    },
+    {
+      "t_us": 3300000,
+      "large_motor": 98,
+      "small_motor": 125
+    },
+    {
+      "t_us": 3316667,
+      "large_motor": 98,
+      "small_motor": 125
+    },
+    {
+      "t_us": 3333333,
+      "large_motor": 98,
+      "small_motor": 125
+    },
+    {
+      "t_us": 3350000,
+      "large_motor": 98,
+      "small_motor": 125
+    },
+    {
+      "t_us": 3366667,
+      "large_motor": 99,
+      "small_motor": 125
+    },
+    {
+      "t_us": 3383333,
+      "large_motor": 99,
+      "small_motor": 126
+    },
+    {
+      "t_us": 3400000,
+      "large_motor": 99,
+      "small_motor": 126
+    },
+    {
+      "t_us": 3416667,
+      "large_motor": 99,
+      "small_motor": 126
+    },
+    {
+      "t_us": 3433333,
+      "large_motor": 99,
+      "small_motor": 126
+    },
+    {
+      "t_us": 3450000,
+      "large_motor": 99,
+      "small_motor": 126
+    },
+    {
+      "t_us": 3466667,
+      "large_motor": 99,
+      "small_motor": 126
+    },
+    {
+      "t_us": 3483333,
+      "large_motor": 99,
+      "small_motor": 126
+    },
+    {
+      "t_us": 3500000,
+      "large_motor": 99,
+      "small_motor": 127
+    },
+    {
+      "t_us": 3516667,
+      "large_motor": 100,
+      "small_motor": 127
+    },
+    {
+      "t_us": 3533333,
+      "large_motor": 100,
+      "small_motor": 127
+    },
+    {
+      "t_us": 3550000,
+      "large_motor": 100,
+      "small_motor": 127
+    },
+    {
+      "t_us": 3566667,
+      "large_motor": 100,
+      "small_motor": 127
+    },
+    {
+      "t_us": 3583333,
+      "large_motor": 100,
+      "small_motor": 127
+    },
+    {
+      "t_us": 3600000,
+      "large_motor": 100,
+      "small_motor": 128
+    },
+    {
+      "t_us": 3616667,
+      "large_motor": 100,
+      "small_motor": 128
+    },
+    {
+      "t_us": 3633333,
+      "large_motor": 100,
+      "small_motor": 128
+    },
+    {
+      "t_us": 3650000,
+      "large_motor": 101,
+      "small_motor": 128
+    },
+    {
+      "t_us": 3666667,
+      "large_motor": 101,
+      "small_motor": 128
+    },
+    {
+      "t_us": 3683333,
+      "large_motor": 101,
+      "small_motor": 128
+    },
+    {
+      "t_us": 3700000,
+      "large_motor": 101,
+      "small_motor": 128
+    },
+    {
+      "t_us": 3716667,
+      "large_motor": 101,
+      "small_motor": 129
+    },
+    {
+      "t_us": 3733333,
+      "large_motor": 101,
+      "small_motor": 129
+    },
+    {
+      "t_us": 3750000,
+      "large_motor": 101,
+      "small_motor": 129
+    },
+    {
+      "t_us": 3766667,
+      "large_motor": 101,
+      "small_motor": 129
+    },
+    {
+      "t_us": 3783333,
+      "large_motor": 101,
+      "small_motor": 129
+    },
+    {
+      "t_us": 3800000,
+      "large_motor": 102,
+      "small_motor": 129
+    },
+    {
+      "t_us": 3816667,
+      "large_motor": 102,
+      "small_motor": 129
+    },
+    {
+      "t_us": 3833333,
+      "large_motor": 102,
+      "small_motor": 130
+    },
+    {
+      "t_us": 3850000,
+      "large_motor": 102,
+      "small_motor": 130
+    },
+    {
+      "t_us": 3866667,
+      "large_motor": 102,
+      "small_motor": 130
+    },
+    {
+      "t_us": 3883333,
+      "large_motor": 102,
+      "small_motor": 130
+    },
+    {
+      "t_us": 3900000,
+      "large_motor": 102,
+      "small_motor": 130
+    },
+    {
+      "t_us": 3916667,
+      "large_motor": 102,
+      "small_motor": 130
+    },
+    {
+      "t_us": 3933333,
+      "large_motor": 102,
+      "small_motor": 130
+    },
+    {
+      "t_us": 3950000,
+      "large_motor": 103,
+      "small_motor": 131
+    },
+    {
+      "t_us": 3966667,
+      "large_motor": 103,
+      "small_motor": 131
+    },
+    {
+      "t_us": 3983333,
+      "large_motor": 103,
+      "small_motor": 131
+    },
+    {
+      "t_us": 4000000,
+      "large_motor": 103,
+      "small_motor": 131
+    },
+    {
+      "t_us": 4016667,
+      "large_motor": 103,
+      "small_motor": 131
+    },
+    {
+      "t_us": 4033333,
+      "large_motor": 103,
+      "small_motor": 131
+    },
+    {
+      "t_us": 4050000,
+      "large_motor": 103,
+      "small_motor": 131
+    },
+    {
+      "t_us": 4066667,
+      "large_motor": 103,
+      "small_motor": 132
+    },
+    {
+      "t_us": 4083333,
+      "large_motor": 104,
+      "small_motor": 132
+    },
+    {
+      "t_us": 4100000,
+      "large_motor": 104,
+      "small_motor": 132
+    },
+    {
+      "t_us": 4116667,
+      "large_motor": 104,
+      "small_motor": 132
+    },
+    {
+      "t_us": 4133333,
+      "large_motor": 104,
+      "small_motor": 132
+    },
+    {
+      "t_us": 4150000,
+      "large_motor": 104,
+      "small_motor": 132
+    },
+    {
+      "t_us": 4166667,
+      "large_motor": 104,
+      "small_motor": 133
+    },
+    {
+      "t_us": 4183333,
+      "large_motor": 104,
+      "small_motor": 133
+    },
+    {
+      "t_us": 4200000,
+      "large_motor": 104,
+      "small_motor": 133
+    },
+    {
+      "t_us": 4216667,
+      "large_motor": 104,
+      "small_motor": 133
+    },
+    {
+      "t_us": 4233333,
+      "large_motor": 105,
+      "small_motor": 133
+    },
+    {
+      "t_us": 4250000,
+      "large_motor": 105,
+      "small_motor": 133
+    },
+    {
+      "t_us": 4266667,
+      "large_motor": 105,
+      "small_motor": 133
+    },
+    {
+      "t_us": 4283333,
+      "large_motor": 105,
+      "small_motor": 134
+    },
+    {
+      "t_us": 4300000,
+      "large_motor": 105,
+      "small_motor": 134
+    },
+    {
+      "t_us": 4316667,
+      "large_motor": 105,
+      "small_motor": 134
+    },
+    {
+      "t_us": 4333333,
+      "large_motor": 105,
+      "small_motor": 134
+    },
+    {
+      "t_us": 4350000,
+      "large_motor": 105,
+      "small_motor": 134
+    },
+    {
+      "t_us": 4366667,
+      "large_motor": 105,
+      "small_motor": 134
+    },
+    {
+      "t_us": 4383333,
+      "large_motor": 106,
+      "small_motor": 134
+    },
+    {
+      "t_us": 4400000,
+      "large_motor": 106,
+      "small_motor": 135
+    },
+    {
+      "t_us": 4416667,
+      "large_motor": 106,
+      "small_motor": 135
+    },
+    {
+      "t_us": 4433333,
+      "large_motor": 106,
+      "small_motor": 135
+    },
+    {
+      "t_us": 4450000,
+      "large_motor": 106,
+      "small_motor": 135
+    },
+    {
+      "t_us": 4466667,
+      "large_motor": 106,
+      "small_motor": 135
+    },
+    {
+      "t_us": 4483333,
+      "large_motor": 106,
+      "small_motor": 135
+    },
+    {
+      "t_us": 4500000,
+      "large_motor": 107,
+      "small_motor": 136
+    },
+    {
+      "t_us": 4516667,
+      "large_motor": 185,
+      "small_motor": 164
+    },
+    {
+      "t_us": 4533333,
+      "large_motor": 185,
+      "small_motor": 164
+    },
+    {
+      "t_us": 4550000,
+      "large_motor": 185,
+      "small_motor": 164
+    },
+    {
+      "t_us": 4566667,
+      "large_motor": 185,
+      "small_motor": 164
+    },
+    {
+      "t_us": 4583333,
+      "large_motor": 185,
+      "small_motor": 164
+    },
+    {
+      "t_us": 4600000,
+      "large_motor": 185,
+      "small_motor": 164
+    },
+    {
+      "t_us": 4616667,
+      "large_motor": 185,
+      "small_motor": 164
+    },
+    {
+      "t_us": 4633333,
+      "large_motor": 185,
+      "small_motor": 164
+    },
+    {
+      "t_us": 4650000,
+      "large_motor": 185,
+      "small_motor": 164
+    },
+    {
+      "t_us": 4666667,
+      "large_motor": 185,
+      "small_motor": 164
+    },
+    {
+      "t_us": 4683333,
+      "large_motor": 185,
+      "small_motor": 164
+    },
+    {
+      "t_us": 4700000,
+      "large_motor": 185,
+      "small_motor": 164
+    },
+    {
+      "t_us": 4716667,
+      "large_motor": 97,
+      "small_motor": 123
+    },
+    {
+      "t_us": 4733333,
+      "large_motor": 97,
+      "small_motor": 123
+    },
+    {
+      "t_us": 4750000,
+      "large_motor": 97,
+      "small_motor": 123
+    },
+    {
+      "t_us": 4766667,
+      "large_motor": 97,
+      "small_motor": 124
+    },
+    {
+      "t_us": 4783333,
+      "large_motor": 97,
+      "small_motor": 124
+    },
+    {
+      "t_us": 4800000,
+      "large_motor": 97,
+      "small_motor": 124
+    },
+    {
+      "t_us": 4816667,
+      "large_motor": 98,
+      "small_motor": 124
+    },
+    {
+      "t_us": 4833333,
+      "large_motor": 98,
+      "small_motor": 124
+    },
+    {
+      "t_us": 4850000,
+      "large_motor": 98,
+      "small_motor": 125
+    },
+    {
+      "t_us": 4866667,
+      "large_motor": 98,
+      "small_motor": 125
+    },
+    {
+      "t_us": 4883333,
+      "large_motor": 98,
+      "small_motor": 125
+    },
+    {
+      "t_us": 4900000,
+      "large_motor": 98,
+      "small_motor": 125
+    },
+    {
+      "t_us": 4916667,
+      "large_motor": 99,
+      "small_motor": 126
+    },
+    {
+      "t_us": 4933333,
+      "large_motor": 99,
+      "small_motor": 126
+    },
+    {
+      "t_us": 4950000,
+      "large_motor": 99,
+      "small_motor": 126
+    },
+    {
+      "t_us": 4966667,
+      "large_motor": 99,
+      "small_motor": 126
+    },
+    {
+      "t_us": 4983333,
+      "large_motor": 99,
+      "small_motor": 126
+    },
+    {
+      "t_us": 5000000,
+      "large_motor": 99,
+      "small_motor": 127
+    },
+    {
+      "t_us": 5016667,
+      "large_motor": 100,
+      "small_motor": 127
+    },
+    {
+      "t_us": 5033333,
+      "large_motor": 100,
+      "small_motor": 127
+    },
+    {
+      "t_us": 5050000,
+      "large_motor": 100,
+      "small_motor": 127
+    },
+    {
+      "t_us": 5066667,
+      "large_motor": 100,
+      "small_motor": 128
+    },
+    {
+      "t_us": 5083333,
+      "large_motor": 100,
+      "small_motor": 128
+    },
+    {
+      "t_us": 5100000,
+      "large_motor": 101,
+      "small_motor": 128
+    },
+    {
+      "t_us": 5116667,
+      "large_motor": 101,
+      "small_motor": 128
+    },
+    {
+      "t_us": 5133333,
+      "large_motor": 101,
+      "small_motor": 128
+    },
+    {
+      "t_us": 5150000,
+      "large_motor": 101,
+      "small_motor": 129
+    },
+    {
+      "t_us": 5166667,
+      "large_motor": 101,
+      "small_motor": 129
+    },
+    {
+      "t_us": 5183333,
+      "large_motor": 101,
+      "small_motor": 129
+    },
+    {
+      "t_us": 5200000,
+      "large_motor": 102,
+      "small_motor": 129
+    },
+    {
+      "t_us": 5216667,
+      "large_motor": 102,
+      "small_motor": 129
+    },
+    {
+      "t_us": 5233333,
+      "large_motor": 102,
+      "small_motor": 130
+    },
+    {
+      "t_us": 5250000,
+      "large_motor": 102,
+      "small_motor": 130
+    },
+    {
+      "t_us": 5266667,
+      "large_motor": 102,
+      "small_motor": 130
+    },
+    {
+      "t_us": 5283333,
+      "large_motor": 102,
+      "small_motor": 130
+    },
+    {
+      "t_us": 5300000,
+      "large_motor": 103,
+      "small_motor": 131
+    },
+    {
+      "t_us": 5316667,
+      "large_motor": 103,
+      "small_motor": 131
+    },
+    {
+      "t_us": 5333333,
+      "large_motor": 103,
+      "small_motor": 131
+    },
+    {
+      "t_us": 5350000,
+      "large_motor": 103,
+      "small_motor": 131
+    },
+    {
+      "t_us": 5366667,
+      "large_motor": 103,
+      "small_motor": 131
+    },
+    {
+      "t_us": 5383333,
+      "large_motor": 103,
+      "small_motor": 132
+    },
+    {
+      "t_us": 5400000,
+      "large_motor": 104,
+      "small_motor": 132
+    },
+    {
+      "t_us": 5416667,
+      "large_motor": 104,
+      "small_motor": 132
+    },
+    {
+      "t_us": 5433333,
+      "large_motor": 104,
+      "small_motor": 132
+    },
+    {
+      "t_us": 5450000,
+      "large_motor": 104,
+      "small_motor": 133
+    },
+    {
+      "t_us": 5466667,
+      "large_motor": 104,
+      "small_motor": 133
+    },
+    {
+      "t_us": 5483333,
+      "large_motor": 105,
+      "small_motor": 133
+    },
+    {
+      "t_us": 5500000,
+      "large_motor": 105,
+      "small_motor": 133
+    },
+    {
+      "t_us": 5516667,
+      "large_motor": 105,
+      "small_motor": 133
+    },
+    {
+      "t_us": 5533333,
+      "large_motor": 105,
+      "small_motor": 134
+    },
+    {
+      "t_us": 5550000,
+      "large_motor": 105,
+      "small_motor": 134
+    },
+    {
+      "t_us": 5566667,
+      "large_motor": 105,
+      "small_motor": 134
+    },
+    {
+      "t_us": 5583333,
+      "large_motor": 106,
+      "small_motor": 134
+    },
+    {
+      "t_us": 5600000,
+      "large_motor": 106,
+      "small_motor": 135
+    },
+    {
+      "t_us": 5616667,
+      "large_motor": 106,
+      "small_motor": 135
+    },
+    {
+      "t_us": 5633333,
+      "large_motor": 106,
+      "small_motor": 135
+    },
+    {
+      "t_us": 5650000,
+      "large_motor": 106,
+      "small_motor": 135
+    },
+    {
+      "t_us": 5666667,
+      "large_motor": 106,
+      "small_motor": 135
+    },
+    {
+      "t_us": 5683333,
+      "large_motor": 106,
+      "small_motor": 135
+    },
+    {
+      "t_us": 5700000,
+      "large_motor": 106,
+      "small_motor": 135
+    },
+    {
+      "t_us": 5716667,
+      "large_motor": 107,
+      "small_motor": 136
+    },
+    {
+      "t_us": 5733333,
+      "large_motor": 107,
+      "small_motor": 136
+    },
+    {
+      "t_us": 5750000,
+      "large_motor": 107,
+      "small_motor": 136
+    },
+    {
+      "t_us": 5766667,
+      "large_motor": 107,
+      "small_motor": 136
+    },
+    {
+      "t_us": 5783333,
+      "large_motor": 107,
+      "small_motor": 136
+    },
+    {
+      "t_us": 5800000,
+      "large_motor": 107,
+      "small_motor": 136
+    },
+    {
+      "t_us": 5816667,
+      "large_motor": 107,
+      "small_motor": 136
+    },
+    {
+      "t_us": 5833333,
+      "large_motor": 107,
+      "small_motor": 137
+    },
+    {
+      "t_us": 5850000,
+      "large_motor": 107,
+      "small_motor": 137
+    },
+    {
+      "t_us": 5866667,
+      "large_motor": 108,
+      "small_motor": 137
+    },
+    {
+      "t_us": 5883333,
+      "large_motor": 108,
+      "small_motor": 137
+    },
+    {
+      "t_us": 5900000,
+      "large_motor": 108,
+      "small_motor": 137
+    },
+    {
+      "t_us": 5916667,
+      "large_motor": 108,
+      "small_motor": 137
+    },
+    {
+      "t_us": 5933333,
+      "large_motor": 108,
+      "small_motor": 138
+    },
+    {
+      "t_us": 5950000,
+      "large_motor": 108,
+      "small_motor": 138
+    },
+    {
+      "t_us": 5966667,
+      "large_motor": 108,
+      "small_motor": 138
+    },
+    {
+      "t_us": 5983333,
+      "large_motor": 108,
+      "small_motor": 138
+    },
+    {
+      "t_us": 6000000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6016667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6033333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6050000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6066667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6083333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6100000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6116667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6133333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6150000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6166667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6183333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6200000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6216667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6233333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6250000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6266667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6283333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6300000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6316667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6333333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6350000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6366667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6383333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6400000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6416667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6433333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6450000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6466667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6483333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6500000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6516667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6533333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6550000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6566667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6583333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6600000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6616667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6633333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6650000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6666667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6683333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6700000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6716667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6733333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6750000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6766667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6783333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6800000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6816667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6833333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6850000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6866667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6883333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6900000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6916667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6933333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6950000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6966667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 6983333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 7000000,
+      "large_motor": 117,
+      "small_motor": 149
+    },
+    {
+      "t_us": 7016667,
+      "large_motor": 117,
+      "small_motor": 149
+    },
+    {
+      "t_us": 7033333,
+      "large_motor": 117,
+      "small_motor": 149
+    },
+    {
+      "t_us": 7050000,
+      "large_motor": 117,
+      "small_motor": 149
+    },
+    {
+      "t_us": 7066667,
+      "large_motor": 117,
+      "small_motor": 149
+    },
+    {
+      "t_us": 7083333,
+      "large_motor": 117,
+      "small_motor": 149
+    },
+    {
+      "t_us": 7100000,
+      "large_motor": 117,
+      "small_motor": 149
+    },
+    {
+      "t_us": 7116667,
+      "large_motor": 117,
+      "small_motor": 149
+    },
+    {
+      "t_us": 7133333,
+      "large_motor": 117,
+      "small_motor": 149
+    },
+    {
+      "t_us": 7150000,
+      "large_motor": 117,
+      "small_motor": 149
+    },
+    {
+      "t_us": 7166667,
+      "large_motor": 117,
+      "small_motor": 149
+    },
+    {
+      "t_us": 7183333,
+      "large_motor": 117,
+      "small_motor": 149
+    },
+    {
+      "t_us": 7200000,
+      "large_motor": 118,
+      "small_motor": 150
+    },
+    {
+      "t_us": 7216667,
+      "large_motor": 118,
+      "small_motor": 150
+    },
+    {
+      "t_us": 7233333,
+      "large_motor": 118,
+      "small_motor": 150
+    },
+    {
+      "t_us": 7250000,
+      "large_motor": 118,
+      "small_motor": 150
+    },
+    {
+      "t_us": 7266667,
+      "large_motor": 118,
+      "small_motor": 150
+    },
+    {
+      "t_us": 7283333,
+      "large_motor": 118,
+      "small_motor": 150
+    },
+    {
+      "t_us": 7300000,
+      "large_motor": 118,
+      "small_motor": 150
+    },
+    {
+      "t_us": 7316667,
+      "large_motor": 118,
+      "small_motor": 150
+    },
+    {
+      "t_us": 7333333,
+      "large_motor": 118,
+      "small_motor": 150
+    },
+    {
+      "t_us": 7350000,
+      "large_motor": 118,
+      "small_motor": 150
+    },
+    {
+      "t_us": 7366667,
+      "large_motor": 118,
+      "small_motor": 150
+    },
+    {
+      "t_us": 7383333,
+      "large_motor": 118,
+      "small_motor": 150
+    },
+    {
+      "t_us": 7400000,
+      "large_motor": 118,
+      "small_motor": 150
+    },
+    {
+      "t_us": 7416667,
+      "large_motor": 118,
+      "small_motor": 151
+    },
+    {
+      "t_us": 7433333,
+      "large_motor": 118,
+      "small_motor": 151
+    },
+    {
+      "t_us": 7450000,
+      "large_motor": 118,
+      "small_motor": 151
+    },
+    {
+      "t_us": 7466667,
+      "large_motor": 118,
+      "small_motor": 151
+    },
+    {
+      "t_us": 7483333,
+      "large_motor": 118,
+      "small_motor": 151
+    },
+    {
+      "t_us": 7500000,
+      "large_motor": 119,
+      "small_motor": 151
+    },
+    {
+      "t_us": 7516667,
+      "large_motor": 119,
+      "small_motor": 151
+    },
+    {
+      "t_us": 7533333,
+      "large_motor": 119,
+      "small_motor": 151
+    },
+    {
+      "t_us": 7550000,
+      "large_motor": 119,
+      "small_motor": 151
+    },
+    {
+      "t_us": 7566667,
+      "large_motor": 119,
+      "small_motor": 151
+    },
+    {
+      "t_us": 7583333,
+      "large_motor": 119,
+      "small_motor": 151
+    },
+    {
+      "t_us": 7600000,
+      "large_motor": 119,
+      "small_motor": 151
+    },
+    {
+      "t_us": 7616667,
+      "large_motor": 119,
+      "small_motor": 151
+    },
+    {
+      "t_us": 7633333,
+      "large_motor": 119,
+      "small_motor": 151
+    },
+    {
+      "t_us": 7650000,
+      "large_motor": 119,
+      "small_motor": 152
+    },
+    {
+      "t_us": 7666667,
+      "large_motor": 119,
+      "small_motor": 152
+    },
+    {
+      "t_us": 7683333,
+      "large_motor": 119,
+      "small_motor": 152
+    },
+    {
+      "t_us": 7700000,
+      "large_motor": 119,
+      "small_motor": 152
+    },
+    {
+      "t_us": 7716667,
+      "large_motor": 119,
+      "small_motor": 152
+    },
+    {
+      "t_us": 7733333,
+      "large_motor": 119,
+      "small_motor": 152
+    },
+    {
+      "t_us": 7750000,
+      "large_motor": 119,
+      "small_motor": 152
+    },
+    {
+      "t_us": 7766667,
+      "large_motor": 119,
+      "small_motor": 152
+    },
+    {
+      "t_us": 7783333,
+      "large_motor": 120,
+      "small_motor": 152
+    },
+    {
+      "t_us": 7800000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 7816667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 7833333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 7850000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 7866667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 7883333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 7900000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 7916667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 7933333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 7950000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 7966667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 7983333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8000000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8016667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8033333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8050000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8066667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8083333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8100000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8116667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8133333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8150000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8166667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8183333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8200000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8216667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8233333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8250000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8266667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8283333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8300000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8316667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8333333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8350000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8366667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8383333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8400000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8416667,
+      "large_motor": 204,
+      "small_motor": 181
+    },
+    {
+      "t_us": 8433333,
+      "large_motor": 204,
+      "small_motor": 181
+    },
+    {
+      "t_us": 8450000,
+      "large_motor": 204,
+      "small_motor": 181
+    },
+    {
+      "t_us": 8466667,
+      "large_motor": 204,
+      "small_motor": 181
+    },
+    {
+      "t_us": 8483333,
+      "large_motor": 204,
+      "small_motor": 181
+    },
+    {
+      "t_us": 8500000,
+      "large_motor": 204,
+      "small_motor": 181
+    },
+    {
+      "t_us": 8516667,
+      "large_motor": 204,
+      "small_motor": 181
+    },
+    {
+      "t_us": 8533333,
+      "large_motor": 204,
+      "small_motor": 181
+    },
+    {
+      "t_us": 8550000,
+      "large_motor": 204,
+      "small_motor": 181
+    },
+    {
+      "t_us": 8566667,
+      "large_motor": 204,
+      "small_motor": 181
+    },
+    {
+      "t_us": 8583333,
+      "large_motor": 204,
+      "small_motor": 181
+    },
+    {
+      "t_us": 8600000,
+      "large_motor": 204,
+      "small_motor": 181
+    },
+    {
+      "t_us": 8616667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8633333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8650000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8666667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8683333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8700000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8716667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8733333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8750000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8766667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8783333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8800000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8816667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8833333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8850000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8866667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8883333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8900000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8916667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8933333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8950000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8966667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 8983333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9000000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9016667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9033333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9050000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9066667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9083333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9100000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9116667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9133333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9150000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9166667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9183333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9200000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9216667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9233333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9250000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9266667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9283333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9300000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9316667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9333333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9350000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9366667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9383333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9400000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9416667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9433333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9450000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9466667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9483333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9500000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9516667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9533333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9550000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9566667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9583333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9600000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9616667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9633333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9650000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9666667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9683333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9700000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9716667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9733333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9750000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9766667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9783333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9800000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9816667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9833333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9850000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9866667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9883333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9900000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9916667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9933333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9950000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9966667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 9983333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 10000000,
+      "large_motor": 122,
+      "small_motor": 156
+    },
+    {
+      "t_us": 10016667,
+      "large_motor": 122,
+      "small_motor": 156
+    },
+    {
+      "t_us": 10033333,
+      "large_motor": 122,
+      "small_motor": 156
+    },
+    {
+      "t_us": 10050000,
+      "large_motor": 122,
+      "small_motor": 156
+    },
+    {
+      "t_us": 10066667,
+      "large_motor": 123,
+      "small_motor": 156
+    },
+    {
+      "t_us": 10083333,
+      "large_motor": 123,
+      "small_motor": 156
+    },
+    {
+      "t_us": 10100000,
+      "large_motor": 123,
+      "small_motor": 156
+    },
+    {
+      "t_us": 10116667,
+      "large_motor": 123,
+      "small_motor": 156
+    },
+    {
+      "t_us": 10133333,
+      "large_motor": 123,
+      "small_motor": 156
+    },
+    {
+      "t_us": 10150000,
+      "large_motor": 123,
+      "small_motor": 156
+    },
+    {
+      "t_us": 10166667,
+      "large_motor": 123,
+      "small_motor": 156
+    },
+    {
+      "t_us": 10183333,
+      "large_motor": 123,
+      "small_motor": 156
+    },
+    {
+      "t_us": 10200000,
+      "large_motor": 123,
+      "small_motor": 156
+    },
+    {
+      "t_us": 10216667,
+      "large_motor": 123,
+      "small_motor": 156
+    },
+    {
+      "t_us": 10233333,
+      "large_motor": 123,
+      "small_motor": 156
+    },
+    {
+      "t_us": 10250000,
+      "large_motor": 123,
+      "small_motor": 156
+    },
+    {
+      "t_us": 10266667,
+      "large_motor": 123,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10283333,
+      "large_motor": 123,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10300000,
+      "large_motor": 123,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10316667,
+      "large_motor": 123,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10333333,
+      "large_motor": 123,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10350000,
+      "large_motor": 123,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10366667,
+      "large_motor": 123,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10383333,
+      "large_motor": 123,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10400000,
+      "large_motor": 123,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10416667,
+      "large_motor": 123,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10433333,
+      "large_motor": 123,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10450000,
+      "large_motor": 123,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10466667,
+      "large_motor": 123,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10483333,
+      "large_motor": 123,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10500000,
+      "large_motor": 124,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10516667,
+      "large_motor": 124,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10533333,
+      "large_motor": 124,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10550000,
+      "large_motor": 124,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10566667,
+      "large_motor": 124,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10583333,
+      "large_motor": 124,
+      "small_motor": 157
+    },
+    {
+      "t_us": 10600000,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10616667,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10633333,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10650000,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10666667,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10683333,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10700000,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10716667,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10733333,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10750000,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10766667,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10783333,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10800000,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10816667,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10833333,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10850000,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10866667,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10883333,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10900000,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10916667,
+      "large_motor": 124,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10933333,
+      "large_motor": 125,
+      "small_motor": 158
+    },
+    {
+      "t_us": 10950000,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 10966667,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 10983333,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11000000,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11016667,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11033333,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11050000,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11066667,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11083333,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11100000,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11116667,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11133333,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11150000,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11166667,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11183333,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11200000,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11216667,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11233333,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11250000,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11266667,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11283333,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11300000,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11316667,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11333333,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11350000,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11366667,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11383333,
+      "large_motor": 125,
+      "small_motor": 159
+    },
+    {
+      "t_us": 11400000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11416667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11433333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11450000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11466667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11483333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11500000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11516667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11533333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11550000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11566667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11583333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11600000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11616667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11633333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11650000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11666667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11683333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11700000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11716667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11733333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11750000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11766667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11783333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11800000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11816667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11833333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11850000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11866667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11883333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11900000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11916667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11933333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11950000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11966667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 11983333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12000000,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 12016667,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 12033333,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 12050000,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 12066667,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 12083333,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 12100000,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 12116667,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 12133333,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 12150000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12166667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12183333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12200000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12216667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12233333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12250000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12266667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12283333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12300000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12316667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12333333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12350000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12366667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12383333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12400000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12416667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12433333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12450000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12466667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12483333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12500000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12516667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12533333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12550000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12566667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12583333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12600000,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 12616667,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 12633333,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 12650000,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 12666667,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 12683333,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 12700000,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 12716667,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 12733333,
+      "large_motor": 102,
+      "small_motor": 115
+    },
+    {
+      "t_us": 12750000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12766667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12783333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12800000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12816667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12833333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12850000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12866667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12883333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12900000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12916667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12933333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12950000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12966667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 12983333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 13000000,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 13016667,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 13033333,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 13050000,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 13066667,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 13083333,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 13100000,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 13116667,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 13133333,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 13150000,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 13166667,
+      "large_motor": 128,
+      "small_motor": 164
+    },
+    {
+      "t_us": 13183333,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 13200000,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 13216667,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 13233333,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 13250000,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 13266667,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 13283333,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 13300000,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 13316667,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 13333333,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 13350000,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 13366667,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 13383333,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 13400000,
+      "large_motor": 129,
+      "small_motor": 165
+    },
+    {
+      "t_us": 13416667,
+      "large_motor": 129,
+      "small_motor": 165
+    },
+    {
+      "t_us": 13433333,
+      "large_motor": 129,
+      "small_motor": 165
+    },
+    {
+      "t_us": 13450000,
+      "large_motor": 129,
+      "small_motor": 165
+    },
+    {
+      "t_us": 13466667,
+      "large_motor": 130,
+      "small_motor": 165
+    },
+    {
+      "t_us": 13483333,
+      "large_motor": 130,
+      "small_motor": 165
+    },
+    {
+      "t_us": 13500000,
+      "large_motor": 130,
+      "small_motor": 165
+    },
+    {
+      "t_us": 13516667,
+      "large_motor": 130,
+      "small_motor": 165
+    },
+    {
+      "t_us": 13533333,
+      "large_motor": 130,
+      "small_motor": 165
+    },
+    {
+      "t_us": 13550000,
+      "large_motor": 130,
+      "small_motor": 165
+    },
+    {
+      "t_us": 13566667,
+      "large_motor": 130,
+      "small_motor": 165
+    },
+    {
+      "t_us": 13583333,
+      "large_motor": 130,
+      "small_motor": 165
+    },
+    {
+      "t_us": 13600000,
+      "large_motor": 130,
+      "small_motor": 165
+    },
+    {
+      "t_us": 13616667,
+      "large_motor": 130,
+      "small_motor": 166
+    },
+    {
+      "t_us": 13633333,
+      "large_motor": 130,
+      "small_motor": 166
+    },
+    {
+      "t_us": 13650000,
+      "large_motor": 130,
+      "small_motor": 166
+    },
+    {
+      "t_us": 13666667,
+      "large_motor": 130,
+      "small_motor": 166
+    },
+    {
+      "t_us": 13683333,
+      "large_motor": 130,
+      "small_motor": 166
+    },
+    {
+      "t_us": 13700000,
+      "large_motor": 130,
+      "small_motor": 166
+    },
+    {
+      "t_us": 13716667,
+      "large_motor": 130,
+      "small_motor": 166
+    },
+    {
+      "t_us": 13733333,
+      "large_motor": 130,
+      "small_motor": 166
+    },
+    {
+      "t_us": 13750000,
+      "large_motor": 131,
+      "small_motor": 166
+    },
+    {
+      "t_us": 13766667,
+      "large_motor": 131,
+      "small_motor": 166
+    },
+    {
+      "t_us": 13783333,
+      "large_motor": 131,
+      "small_motor": 166
+    },
+    {
+      "t_us": 13800000,
+      "large_motor": 131,
+      "small_motor": 166
+    },
+    {
+      "t_us": 13816667,
+      "large_motor": 131,
+      "small_motor": 166
+    },
+    {
+      "t_us": 13833333,
+      "large_motor": 131,
+      "small_motor": 166
+    },
+    {
+      "t_us": 13850000,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 13866667,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 13883333,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 13900000,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 13916667,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 13933333,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 13950000,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 13966667,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 13983333,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 14000000,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 14016667,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 14033333,
+      "large_motor": 132,
+      "small_motor": 167
+    },
+    {
+      "t_us": 14050000,
+      "large_motor": 132,
+      "small_motor": 167
+    },
+    {
+      "t_us": 14066667,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 14083333,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 14100000,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 14116667,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 14133333,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 14150000,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 14166667,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 14183333,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 14200000,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 14216667,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 14233333,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 14250000,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 14266667,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 14283333,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 14300000,
+      "large_motor": 132,
+      "small_motor": 169
+    },
+    {
+      "t_us": 14316667,
+      "large_motor": 132,
+      "small_motor": 169
+    },
+    {
+      "t_us": 14333333,
+      "large_motor": 133,
+      "small_motor": 169
+    },
+    {
+      "t_us": 14350000,
+      "large_motor": 133,
+      "small_motor": 169
+    },
+    {
+      "t_us": 14366667,
+      "large_motor": 133,
+      "small_motor": 169
+    },
+    {
+      "t_us": 14383333,
+      "large_motor": 133,
+      "small_motor": 169
+    },
+    {
+      "t_us": 14400000,
+      "large_motor": 133,
+      "small_motor": 169
+    },
+    {
+      "t_us": 14416667,
+      "large_motor": 133,
+      "small_motor": 169
+    },
+    {
+      "t_us": 14433333,
+      "large_motor": 133,
+      "small_motor": 169
+    },
+    {
+      "t_us": 14450000,
+      "large_motor": 133,
+      "small_motor": 169
+    },
+    {
+      "t_us": 14466667,
+      "large_motor": 133,
+      "small_motor": 169
+    },
+    {
+      "t_us": 14483333,
+      "large_motor": 133,
+      "small_motor": 169
+    },
+    {
+      "t_us": 14500000,
+      "large_motor": 133,
+      "small_motor": 169
+    },
+    {
+      "t_us": 14516667,
+      "large_motor": 133,
+      "small_motor": 170
+    },
+    {
+      "t_us": 14533333,
+      "large_motor": 133,
+      "small_motor": 170
+    },
+    {
+      "t_us": 14550000,
+      "large_motor": 133,
+      "small_motor": 170
+    },
+    {
+      "t_us": 14566667,
+      "large_motor": 133,
+      "small_motor": 170
+    },
+    {
+      "t_us": 14583333,
+      "large_motor": 133,
+      "small_motor": 170
+    },
+    {
+      "t_us": 14600000,
+      "large_motor": 133,
+      "small_motor": 170
+    },
+    {
+      "t_us": 14616667,
+      "large_motor": 215,
+      "small_motor": 192
+    },
+    {
+      "t_us": 14633333,
+      "large_motor": 215,
+      "small_motor": 192
+    },
+    {
+      "t_us": 14650000,
+      "large_motor": 215,
+      "small_motor": 192
+    },
+    {
+      "t_us": 14666667,
+      "large_motor": 215,
+      "small_motor": 192
+    },
+    {
+      "t_us": 14683333,
+      "large_motor": 215,
+      "small_motor": 192
+    },
+    {
+      "t_us": 14700000,
+      "large_motor": 215,
+      "small_motor": 192
+    },
+    {
+      "t_us": 14716667,
+      "large_motor": 215,
+      "small_motor": 192
+    },
+    {
+      "t_us": 14733333,
+      "large_motor": 215,
+      "small_motor": 192
+    },
+    {
+      "t_us": 14750000,
+      "large_motor": 215,
+      "small_motor": 192
+    },
+    {
+      "t_us": 14766667,
+      "large_motor": 215,
+      "small_motor": 192
+    },
+    {
+      "t_us": 14783333,
+      "large_motor": 215,
+      "small_motor": 192
+    },
+    {
+      "t_us": 14800000,
+      "large_motor": 215,
+      "small_motor": 192
+    },
+    {
+      "t_us": 14816667,
+      "large_motor": 127,
+      "small_motor": 161
+    },
+    {
+      "t_us": 14833333,
+      "large_motor": 127,
+      "small_motor": 161
+    },
+    {
+      "t_us": 14850000,
+      "large_motor": 127,
+      "small_motor": 161
+    },
+    {
+      "t_us": 14866667,
+      "large_motor": 127,
+      "small_motor": 161
+    },
+    {
+      "t_us": 14883333,
+      "large_motor": 127,
+      "small_motor": 162
+    },
+    {
+      "t_us": 14900000,
+      "large_motor": 127,
+      "small_motor": 162
+    },
+    {
+      "t_us": 14916667,
+      "large_motor": 127,
+      "small_motor": 162
+    },
+    {
+      "t_us": 14933333,
+      "large_motor": 127,
+      "small_motor": 162
+    },
+    {
+      "t_us": 14950000,
+      "large_motor": 127,
+      "small_motor": 162
+    },
+    {
+      "t_us": 14966667,
+      "large_motor": 127,
+      "small_motor": 162
+    },
+    {
+      "t_us": 14983333,
+      "large_motor": 127,
+      "small_motor": 162
+    },
+    {
+      "t_us": 15000000,
+      "large_motor": 128,
+      "small_motor": 162
+    },
+    {
+      "t_us": 15016667,
+      "large_motor": 128,
+      "small_motor": 162
+    },
+    {
+      "t_us": 15033333,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 15050000,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 15066667,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 15083333,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 15100000,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 15116667,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 15133333,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 15150000,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 15166667,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 15183333,
+      "large_motor": 128,
+      "small_motor": 163
+    },
+    {
+      "t_us": 15200000,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 15216667,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 15233333,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 15250000,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 15266667,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 15283333,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 15300000,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 15316667,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 15333333,
+      "large_motor": 129,
+      "small_motor": 164
+    },
+    {
+      "t_us": 15350000,
+      "large_motor": 129,
+      "small_motor": 165
+    },
+    {
+      "t_us": 15366667,
+      "large_motor": 129,
+      "small_motor": 165
+    },
+    {
+      "t_us": 15383333,
+      "large_motor": 129,
+      "small_motor": 165
+    },
+    {
+      "t_us": 15400000,
+      "large_motor": 130,
+      "small_motor": 165
+    },
+    {
+      "t_us": 15416667,
+      "large_motor": 130,
+      "small_motor": 165
+    },
+    {
+      "t_us": 15433333,
+      "large_motor": 130,
+      "small_motor": 165
+    },
+    {
+      "t_us": 15450000,
+      "large_motor": 130,
+      "small_motor": 165
+    },
+    {
+      "t_us": 15466667,
+      "large_motor": 130,
+      "small_motor": 165
+    },
+    {
+      "t_us": 15483333,
+      "large_motor": 130,
+      "small_motor": 165
+    },
+    {
+      "t_us": 15500000,
+      "large_motor": 130,
+      "small_motor": 165
+    },
+    {
+      "t_us": 15516667,
+      "large_motor": 130,
+      "small_motor": 166
+    },
+    {
+      "t_us": 15533333,
+      "large_motor": 130,
+      "small_motor": 166
+    },
+    {
+      "t_us": 15550000,
+      "large_motor": 130,
+      "small_motor": 166
+    },
+    {
+      "t_us": 15566667,
+      "large_motor": 130,
+      "small_motor": 166
+    },
+    {
+      "t_us": 15583333,
+      "large_motor": 130,
+      "small_motor": 166
+    },
+    {
+      "t_us": 15600000,
+      "large_motor": 130,
+      "small_motor": 166
+    },
+    {
+      "t_us": 15616667,
+      "large_motor": 131,
+      "small_motor": 166
+    },
+    {
+      "t_us": 15633333,
+      "large_motor": 131,
+      "small_motor": 166
+    },
+    {
+      "t_us": 15650000,
+      "large_motor": 131,
+      "small_motor": 166
+    },
+    {
+      "t_us": 15666667,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 15683333,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 15700000,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 15716667,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 15733333,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 15750000,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 15766667,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 15783333,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 15800000,
+      "large_motor": 131,
+      "small_motor": 167
+    },
+    {
+      "t_us": 15816667,
+      "large_motor": 132,
+      "small_motor": 167
+    },
+    {
+      "t_us": 15833333,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 15850000,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 15866667,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 15883333,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 15900000,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 15916667,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 15933333,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 15950000,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 15966667,
+      "large_motor": 132,
+      "small_motor": 168
+    },
+    {
+      "t_us": 15983333,
+      "large_motor": 132,
+      "small_motor": 169
+    },
+    {
+      "t_us": 16000000,
+      "large_motor": 132,
+      "small_motor": 169
+    },
+    {
+      "t_us": 16016667,
+      "large_motor": 133,
+      "small_motor": 169
+    },
+    {
+      "t_us": 16033333,
+      "large_motor": 133,
+      "small_motor": 169
+    },
+    {
+      "t_us": 16050000,
+      "large_motor": 133,
+      "small_motor": 169
+    },
+    {
+      "t_us": 16066667,
+      "large_motor": 133,
+      "small_motor": 169
+    },
+    {
+      "t_us": 16083333,
+      "large_motor": 133,
+      "small_motor": 169
+    },
+    {
+      "t_us": 16100000,
+      "large_motor": 133,
+      "small_motor": 169
+    },
+    {
+      "t_us": 16116667,
+      "large_motor": 133,
+      "small_motor": 169
+    },
+    {
+      "t_us": 16133333,
+      "large_motor": 133,
+      "small_motor": 169
+    },
+    {
+      "t_us": 16150000,
+      "large_motor": 133,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16166667,
+      "large_motor": 133,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16183333,
+      "large_motor": 133,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16200000,
+      "large_motor": 133,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16216667,
+      "large_motor": 133,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16233333,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16250000,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16266667,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16283333,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16300000,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16316667,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16333333,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16350000,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16366667,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16383333,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16400000,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16416667,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16433333,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16450000,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16466667,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16483333,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16500000,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16516667,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16533333,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16550000,
+      "large_motor": 134,
+      "small_motor": 170
+    },
+    {
+      "t_us": 16566667,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16583333,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16600000,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16616667,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16633333,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16650000,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16666667,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16683333,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16700000,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16716667,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16733333,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16750000,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16766667,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16783333,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16800000,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16816667,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16833333,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16850000,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16866667,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16883333,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16900000,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16916667,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16933333,
+      "large_motor": 134,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16950000,
+      "large_motor": 135,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16966667,
+      "large_motor": 135,
+      "small_motor": 171
+    },
+    {
+      "t_us": 16983333,
+      "large_motor": 135,
+      "small_motor": 171
+    },
+    {
+      "t_us": 17000000,
+      "large_motor": 135,
+      "small_motor": 171
+    },
+    {
+      "t_us": 17016667,
+      "large_motor": 135,
+      "small_motor": 171
+    },
+    {
+      "t_us": 17033333,
+      "large_motor": 135,
+      "small_motor": 171
+    },
+    {
+      "t_us": 17050000,
+      "large_motor": 135,
+      "small_motor": 171
+    },
+    {
+      "t_us": 17066667,
+      "large_motor": 135,
+      "small_motor": 171
+    },
+    {
+      "t_us": 17083333,
+      "large_motor": 135,
+      "small_motor": 171
+    },
+    {
+      "t_us": 17100000,
+      "large_motor": 135,
+      "small_motor": 171
+    },
+    {
+      "t_us": 17116667,
+      "large_motor": 135,
+      "small_motor": 171
+    },
+    {
+      "t_us": 17133333,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17150000,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17166667,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17183333,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17200000,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17216667,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17233333,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17250000,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17266667,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17283333,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17300000,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17316667,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17333333,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17350000,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17366667,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17383333,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17400000,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17416667,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17433333,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17450000,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17466667,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17483333,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17500000,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17516667,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17533333,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17550000,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17566667,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17583333,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17600000,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17616667,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17633333,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17650000,
+      "large_motor": 135,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17666667,
+      "large_motor": 136,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17683333,
+      "large_motor": 136,
+      "small_motor": 172
+    },
+    {
+      "t_us": 17700000,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 17716667,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 17733333,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 17750000,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 17766667,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 17783333,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 17800000,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 17816667,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 17833333,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 17850000,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 17866667,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 17883333,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 17900000,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 17916667,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 17933333,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 17950000,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 17966667,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 17983333,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 18000000,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 18016667,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 18033333,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 18050000,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 18066667,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 18083333,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 18100000,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 18116667,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 18133333,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 18150000,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 18166667,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 18183333,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 18200000,
+      "large_motor": 136,
+      "small_motor": 173
+    },
+    {
+      "t_us": 18216667,
+      "large_motor": 136,
+      "small_motor": 174
+    },
+    {
+      "t_us": 18233333,
+      "large_motor": 136,
+      "small_motor": 174
+    },
+    {
+      "t_us": 18250000,
+      "large_motor": 137,
+      "small_motor": 174
+    },
+    {
+      "t_us": 18266667,
+      "large_motor": 137,
+      "small_motor": 174
+    },
+    {
+      "t_us": 18283333,
+      "large_motor": 137,
+      "small_motor": 174
+    },
+    {
+      "t_us": 18300000,
+      "large_motor": 137,
+      "small_motor": 174
+    },
+    {
+      "t_us": 18316667,
+      "large_motor": 137,
+      "small_motor": 174
+    },
+    {
+      "t_us": 18333333,
+      "large_motor": 137,
+      "small_motor": 175
+    },
+    {
+      "t_us": 18350000,
+      "large_motor": 137,
+      "small_motor": 175
+    },
+    {
+      "t_us": 18366667,
+      "large_motor": 137,
+      "small_motor": 175
+    },
+    {
+      "t_us": 18383333,
+      "large_motor": 138,
+      "small_motor": 175
+    },
+    {
+      "t_us": 18400000,
+      "large_motor": 138,
+      "small_motor": 175
+    },
+    {
+      "t_us": 18416667,
+      "large_motor": 138,
+      "small_motor": 175
+    },
+    {
+      "t_us": 18433333,
+      "large_motor": 138,
+      "small_motor": 175
+    },
+    {
+      "t_us": 18450000,
+      "large_motor": 138,
+      "small_motor": 176
+    },
+    {
+      "t_us": 18466667,
+      "large_motor": 138,
+      "small_motor": 176
+    },
+    {
+      "t_us": 18483333,
+      "large_motor": 138,
+      "small_motor": 176
+    },
+    {
+      "t_us": 18500000,
+      "large_motor": 138,
+      "small_motor": 176
+    },
+    {
+      "t_us": 18516667,
+      "large_motor": 138,
+      "small_motor": 176
+    },
+    {
+      "t_us": 18533333,
+      "large_motor": 139,
+      "small_motor": 176
+    },
+    {
+      "t_us": 18550000,
+      "large_motor": 139,
+      "small_motor": 176
+    },
+    {
+      "t_us": 18566667,
+      "large_motor": 139,
+      "small_motor": 177
+    },
+    {
+      "t_us": 18583333,
+      "large_motor": 139,
+      "small_motor": 177
+    },
+    {
+      "t_us": 18600000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18616667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18633333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18650000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18666667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18683333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18700000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18716667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18733333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18750000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18766667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18783333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18800000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18816667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18833333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18850000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18866667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18883333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18900000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18916667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18933333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18950000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18966667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 18983333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19000000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19016667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19033333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19050000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19066667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19083333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19100000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19116667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19133333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19150000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19166667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19183333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19200000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19216667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19233333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19250000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19266667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19283333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19300000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19316667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19333333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19350000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19366667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19383333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19400000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19416667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19433333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19450000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19466667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19483333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19500000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19516667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19533333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19550000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19566667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19583333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19600000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19616667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19633333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19650000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19666667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19683333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19700000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19716667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19733333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19750000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19766667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19783333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19800000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19816667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19833333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19850000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19866667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19883333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19900000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19916667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19933333,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19950000,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19966667,
+      "large_motor": 0,
+      "small_motor": 0
+    },
+    {
+      "t_us": 19983333,
+      "large_motor": 0,
+      "small_motor": 0
+    }
+  ],
+  "capture": {
+    "clock": "monotonic-receive",
+    "initial_state_known": true,
+    "termination": "source-ended",
+    "local_dropped_events": 0,
+    "provenance": "Reconstructed from the Daytona USA Circuit Edition (Sega Saturn) rumble profile in eblitui-rumble-files (CC-BY-SA-4.0); representative 20 s lap at 60 Hz, not a hardware capture."
+  },
+  "edited": false
+}
